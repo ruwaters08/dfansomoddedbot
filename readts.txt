@@ -1,0 +1,10 @@
+go onto https://aistudio.google.com/app/api-keys and make an api key. copy it
+go into Clashmacro\coc-attack-bot\src\utils\config.py right click and select edit/open with notepad
+go to the line "google_gemini_api_key": "put_it_here_twin", and replace put_it_here_twin with your api key
+save your changes and go back to coc-attack-bot, making sure not to select and file/folder
+press ALT + F then S then A
+run in the termminal that comes up python main.py
+i already have things setup so you can just put in 4, 2, and y in that order
+make sure you have clash of clans open with no program infront of it
+
+if its clicking in the wrong places try setting your resolution to 1920x1200
